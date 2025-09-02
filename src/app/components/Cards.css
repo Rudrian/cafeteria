@@ -1,0 +1,95 @@
+body {
+  background-color: #1E0E01;
+  font-family: Arial, sans-serif;
+}
+
+.cards-section {
+  padding: 2rem;
+}
+
+.cards-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 50px 0;
+  color: #ff914d;
+  font-family: "Pacifico", cursive;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.3);
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.card {
+  width: 18rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+.card-image-wrapper {
+  width: 100%;
+  height: 220px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image {
+  transform: scale(1.1);
+}
+
+.card-content {
+  padding: 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.card-description {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}
+
+.card-button {
+  background: linear-gradient(135deg, #ff914d, #ad6405);
+  color: white;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  cursor: pointer;
+  border: none;
+}
